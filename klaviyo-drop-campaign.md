@@ -9,7 +9,7 @@ Drop: **Mon Dec 15, 9:00 AM PT**. All times below are Pacific.
 | Drop page (sign-ups) | `https://jushowitis.com` |
 | **Early access**: opens at 8:45 AM Dec 15, only with this link | `https://jushowitis.com/?early=FW26LIST` |
 | Free-shipping link (applies DROPLIST at checkout) | `https://jushowitis.com/discount/DROPLIST?redirect=/collections/all` |
-| Painter Pants ($225) | `https://jushowitis.com/products/painter-pants` |
+| Painter Pants ($195) | `https://jushowitis.com/products/painter-pants` |
 | Plaid Hoodie ($175) | `https://jushowitis.com/products/plaid-hoodie` |
 | C'est La Vie Tee ($55) | `https://jushowitis.com/products/cest-la-vie-tee` |
 | Big Beanie ($35, available now) | `https://jushowitis.com/products/big-beanie` |
@@ -17,8 +17,8 @@ Drop: **Mon Dec 15, 9:00 AM PT**. All times below are Pacific.
 **DROPLIST:** free shipping on orders of $250 or more, for the list only. It **ends automatically at midnight on Tue Dec 16.**
 
 **Hitting $250:**
-- Pants + tee = $280 ✅
-- Hoodie + pants = $400 ✅
+- Pants + tee = $250 ✅ (exactly)
+- Hoodie + pants = $370 ✅
 - Hoodie + tee = $230 ❌ (adding a beanie makes it $265 ✅)
 
 **Early access:** anyone who opens the early link sees "You have early access", and their countdown ends at 8:45 instead of 9:00. Before 8:45 the link works but the store stays closed, so it's fine to send it the night before. You can change the code or the number of minutes under Online Store → Themes → Customize → Drop page → Early access.
@@ -62,7 +62,7 @@ The GIF is 7.9 MB. That's fine on the site but too heavy for email, so use the p
 > Fall/Winter 2026 lands Monday, Dec 15 at 9 AM PT.
 >
 > *[Hoodie image]* **Plaid Hoodie:** custom plaid print, distressed, kangaroo pocket. $175
-> *[Pants image]* **Painter Pants:** distressing and paint splatters, baggy fit, double knee. $225
+> *[Pants image]* **Painter Pants:** distressing and paint splatters, baggy fit, double knee. $195
 > *[Tee image]* **C'est La Vie Tee:** distressed, faded, boxy fit. $55
 >
 > Small run. When it's gone, it's gone.
@@ -110,7 +110,7 @@ The GIF is 7.9 MB. That's fine on the site but too heavy for email, so use the p
 > **[Shop FW26 →]** free-shipping link
 >
 > Free shipping on orders of $250 or more is already applied through that button.
-> Pants + tee = $280. You're covered.
+> Pants + tee = $250. You're covered.
 
 ---
 
